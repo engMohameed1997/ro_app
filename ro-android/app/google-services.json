@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "162435045124",
+    "project_id": "ro-mobile-e1dce",
+    "storage_bucket": "ro-mobile-e1dce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162435045124:android:f9e658592f5877446f6251",
+        "android_client_info": {
+          "package_name": "com.ro.water"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCWocxA6oblVDtvFbFDsaBFcE0VVNTJvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

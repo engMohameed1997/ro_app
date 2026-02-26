@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accept_order">قبول الطلب</string>
+    <string name="app_name">مياه RO</string>
+    <string name="back">رجوع</string>
+    <string name="cancel">إلغاء</string>
+    <string name="company">شركة توصيل</string>
+    <string name="confirm">تأكيد</string>
+    <string name="estimated_time">الوقت المتوقع</string>
+    <string name="gallon">غالون</string>
+    <string name="gcm_defaultSenderId" translatable="false">162435045124</string>
+    <string name="google_api_key" translatable="false">AIzaSyCCWocxA6oblVDtvFbFDsaBFcE0VVNTJvA</string>
+    <string name="google_app_id" translatable="false">1:162435045124:android:f9e658592f5877446f6251</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCCWocxA6oblVDtvFbFDsaBFcE0VVNTJvA</string>
+    <string name="google_storage_bucket" translatable="false">ro-mobile-e1dce.firebasestorage.app</string>
+    <string name="iqd">د.ع</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="minutes">دقيقة</string>
+    <string name="mobile_vendor">بائع متجول</string>
+    <string name="my_orders">طلباتي</string>
+    <string name="offline">غير متصل</string>
+    <string name="online">متصل</string>
+    <string name="order_completed">تم التوصيل</string>
+    <string name="order_water">اطلب ماء</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="project_id" translatable="false">ro-mobile-e1dce</string>
+    <string name="rating">التقييم</string>
+    <string name="reject_order">رفض الطلب</string>
+    <string name="send_otp">إرسال رمز التحقق</string>
+    <string name="vendor_nearby">البائع قريب!</string>
+    <string name="verify">تأكيد</string>
+    <style name="Theme.ROWater" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF1E88E5</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

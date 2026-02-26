@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مياه RO</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="send_otp">إرسال رمز التحقق</string>
+    <string name="verify">تأكيد</string>
+    <string name="order_water">اطلب ماء</string>
+    <string name="mobile_vendor">بائع متجول</string>
+    <string name="company">شركة توصيل</string>
+    <string name="my_orders">طلباتي</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="rating">التقييم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="back">رجوع</string>
+    <string name="online">متصل</string>
+    <string name="offline">غير متصل</string>
+    <string name="accept_order">قبول الطلب</string>
+    <string name="reject_order">رفض الطلب</string>
+    <string name="vendor_nearby">البائع قريب!</string>
+    <string name="order_completed">تم التوصيل</string>
+    <string name="estimated_time">الوقت المتوقع</string>
+    <string name="minutes">دقيقة</string>
+    <string name="gallon">غالون</string>
+    <string name="iqd">د.ع</string>
+    <string name="location_permission_title">صلاحية الموقع مطلوبة</string>
+    <string name="location_permission_desc">نحتاج الوصول إلى موقعك لعرض البائعين القريبين منك</string>
+    <string name="allow_location">السماح بالوصول إلى الموقع</string>
+</resources>

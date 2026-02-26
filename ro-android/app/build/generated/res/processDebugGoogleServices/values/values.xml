@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">162435045124</string>
+    <string name="google_api_key" translatable="false">AIzaSyCCWocxA6oblVDtvFbFDsaBFcE0VVNTJvA</string>
+    <string name="google_app_id" translatable="false">1:162435045124:android:f9e658592f5877446f6251</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCCWocxA6oblVDtvFbFDsaBFcE0VVNTJvA</string>
+    <string name="google_storage_bucket" translatable="false">ro-mobile-e1dce.firebasestorage.app</string>
+    <string name="project_id" translatable="false">ro-mobile-e1dce</string>
+</resources>
